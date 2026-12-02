@@ -51,14 +51,16 @@ function Index() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-6xl px-4 py-16">
-        <div className="grid gap-6 md:grid-cols-3">
-          {[{ i: Heart, t: "Excellence médicale", d: "Une équipe formée à toutes les espèces, du Rottweiler au gecko." },
-            { i: Lock, t: "Données protégées", d: "Dossiers médicaux chiffrés, accès client sécurisé." },
-            { i: ShieldCheck, t: "Confiance", d: "Un cabinet de proximité, l'accueil chaleureux de Véronique." }].map(({ i: I, t, d }) => (
-            <div key={t} className="flex gap-4"><div className="grid h-11 w-11 shrink-0 place-items-center rounded-lg bg-accent text-accent-foreground"><I className="h-5 w-5" /></div>
-              <div><h3 className="font-semibold">{t}</h3><p className="text-sm text-muted-foreground">{d}</p></div></div>
-          ))}
+      <section className="bg-card py-16">
+        <div className="mx-auto max-w-6xl px-4">
+          <div className="grid gap-6 md:grid-cols-3">
+            {[{ i: Heart, t: "Excellence médicale", d: "Une équipe formée à toutes les espèces, du Rottweiler au gecko." },
+              { i: Lock, t: "Données protégées", d: "Dossiers médicaux chiffrés, accès client sécurisé." },
+              { i: ShieldCheck, t: "Confiance", d: "Un cabinet de proximité, l'accueil chaleureux de Véronique." }].map(({ i: I, t, d }) => (
+              <div key={t} className="flex gap-4"><div className="grid h-11 w-11 shrink-0 place-items-center rounded-lg bg-accent text-accent-foreground"><I className="h-5 w-5" /></div>
+                <div><h3 className="font-semibold">{t}</h3><p className="text-sm text-muted-foreground">{d}</p></div></div>
+            ))}
+          </div>
         </div>
       </section>
 

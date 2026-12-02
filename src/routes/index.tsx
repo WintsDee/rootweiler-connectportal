@@ -62,6 +62,18 @@ function Index() {
         </div>
       </section>
 
+      <section className="mx-auto max-w-6xl px-4 py-16">
+        <h2 className="text-3xl font-bold">Équipements & plateau technique</h2>
+        <div className="mt-8 grid gap-6 md:grid-cols-3">
+          {equipment.map(({ icon: I, title, desc }) => (
+            <div key={title} className="relative overflow-hidden rounded-2xl bg-night-gradient p-6 text-night-foreground">
+              <div className="circuit-grid absolute inset-0 opacity-30" />
+              <div className="relative"><I className="h-8 w-8 text-primary" /><h3 className="mt-4 text-xl font-semibold">{title}</h3><p className="mt-2 text-sm text-night-foreground/75">{desc}</p></div>
+            </div>
+          ))}
+        </div>
+      </section>
+
       <section className="bg-card py-16">
         <div className="mx-auto max-w-6xl px-4">
           <h2 className="text-3xl font-bold">L'équipe</h2>
@@ -76,18 +88,6 @@ function Index() {
               </div>
             ))}
           </div>
-        </div>
-      </section>
-
-      <section className="mx-auto max-w-6xl px-4 py-16">
-        <h2 className="text-3xl font-bold">Équipements & plateau technique</h2>
-        <div className="mt-8 grid gap-6 md:grid-cols-3">
-          {equipment.map(({ icon: I, title, desc }) => (
-            <div key={title} className="relative overflow-hidden rounded-2xl bg-night-gradient p-6 text-night-foreground">
-              <div className="circuit-grid absolute inset-0 opacity-30" />
-              <div className="relative"><I className="h-8 w-8 text-primary" /><h3 className="mt-4 text-xl font-semibold">{title}</h3><p className="mt-2 text-sm text-night-foreground/75">{desc}</p></div>
-            </div>
-          ))}
         </div>
       </section>
 

@@ -30,5 +30,5 @@ export const team = [
   { name: "Lucas", role: "Auxiliaire de santé vétérinaire", desc: "Bloc opératoire et suivi des hospitalisations.", emoji: "💉" },
   { name: "Emma", role: "Auxiliaire de santé vétérinaire", desc: "Accueil des patients, soins et conseils nutrition.", emoji: "💉" },
   { name: "Inès", role: "Auxiliaire de santé vétérinaire", desc: "Laboratoire, radiologie et hygiène.", emoji: "💉" },
-  { name: "Dr Marc Schmitt", role: "Vétérinaire itinérant", desc: "Visites à domicile avec équipement connecté et accès sécurisé (VPN) au dossier médical.", emoji: "🚐" },
+  { name: "Dr Julien Schmitt", role: "Vétérinaire itinérant", desc: "Visites à domicile avec équipement connecté et accès sécurisé (VPN) au dossier médical.", emoji: "🚐" },
 ];

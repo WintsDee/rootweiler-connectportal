@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Demo-only data: all appointments, animals and reports come from src/lib/mock-data.ts; the client sign-in is a sessionStorage demo (src/lib/demo-auth.ts). Why: the brief asks for mocks; swap for Lovable Cloud when real accounts are needed.
+- Shared navbar/footer live in src/components/SiteHeader.tsx, rendered once in __root.tsx. Why: one layout for every page.
